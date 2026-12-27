@@ -1,0 +1,33 @@
+{
+ "n": 4771,
+ "name": "Stage Musicals Organizer",
+ "function": "stage musicals organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff70a6",
+ "layout": "apron",
+ "port": 47710,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  33.0,
+  3.3,
+  31.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (musical numbers)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M48 88 V34 l40 -10 v52\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"88\" r=\"11\" fill=\"#ff70a6\"/><circle cx=\"78\" cy=\"76\" r=\"11\" fill=\"#ff70a6\"/></svg>"
+}
