@@ -1,0 +1,10 @@
+name: ara4771
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stage Musicals Organizer — stage musicals organizer with cards, collections, records and shared responsibilities (ARA 4771, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4771:
+    main: src/main.cr
